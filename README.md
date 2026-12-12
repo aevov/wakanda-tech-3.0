@@ -33,6 +33,7 @@ The full mapping — the waves of AI, the waves of the web, and the AUF internal
 Generation 3.0 is the archive rung. It predates the substrate vocabulary, and the record is stated in the
 repositories that came after it rather than here:
 
+- The position the condition set formalises, stated as seven papers with the attribution record naming Ifá cosmology as the root: [philosophy-of-intelligence](https://github.com/aevov/philosophy-of-intelligence), rendered as pages at [spaces/wpwakanda/philosophy-of-intelligence](https://huggingface.co/spaces/wpwakanda/philosophy-of-intelligence).
 - The condition set D-1 to D-4 and SEC-1 to SEC-4: [physics-of-intelligence](https://github.com/aevov/physics-of-intelligence).
 - The qualified descriptor `Q-LBM` / `QLBM`, with the dated census of the other parties using those letters: [QLBM](https://github.com/aevov/QLBM).
 - The stage theories as papers, with their DOIs: [auf-papers](https://github.com/aevov/auf-papers).
